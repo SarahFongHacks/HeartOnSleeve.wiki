@@ -1,2 +1,13 @@
 Welcome to the HeartOnSleeve wiki!
 ![](http://dancingtomatoes.weebly.com/uploads/1/1/0/5/110577083/hugbears_orig.gif)
+![](http://dancingtomatoes.weebly.com/uploads/1/1/0/5/110577083/sarah_orig.jpg)
+![](http://dancingtomatoes.weebly.com/uploads/1/1/0/5/110577083/samantha_orig.jpg)
+![](http://dancingtomatoes.weebly.com/uploads/1/1/0/5/110577083/bluefront_orig.jpg)
+![](http://dancingtomatoes.weebly.com/uploads/1/1/0/5/110577083/blueback_orig.jpg)
+![](http://dancingtomatoes.weebly.com/uploads/1/1/0/5/110577083/sammie_orig.jpg)
+![](http://dancingtomatoes.weebly.com/uploads/1/1/0/5/110577083/redback_orig.jpg)
+![](http://dancingtomatoes.weebly.com/uploads/1/1/0/5/110577083/redfront_orig.jpg)
+![](http://dancingtomatoes.weebly.com/uploads/1/1/0/5/110577083/heart1_orig.jpg)
+![](http://dancingtomatoes.weebly.com/uploads/1/1/0/5/110577083/heart1back_orig.jpg)
+![](http://dancingtomatoes.weebly.com/uploads/1/1/0/5/110577083/man_orig.gif)
+![](http://dancingtomatoes.weebly.com/uploads/1/1/0/5/110577083/happy_orig.jpg)
