@@ -1,2 +1,2 @@
 Welcome to the HeartOnSleeve wiki!
-![](http://www.clipartpanda.com/categories/hug-clip-art-free)
+![](http://dancingtomatoes.weebly.com/uploads/1/1/0/5/110577083/hugbears_orig.gif)
